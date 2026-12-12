@@ -1,8 +1,6 @@
 # 2 užduotis. Paruošti GIS infrastruktūrą, publikuoti WMS el. paslaugas ir duomenų rinkinius
 
-Lina Erlickienė, VU, „Žemėlapių naršyklės ir elektroninės paslaugos“.
-
-## Kas čia yra
+## Kas yra
 
 | Failas | Kas tai |
 |---|---|
