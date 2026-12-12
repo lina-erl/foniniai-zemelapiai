@@ -1,0 +1,22 @@
+.sidebar {
+  width: 21rem;
+}
+
+.popup-content {
+  max-height: 300px;
+}
+
+/* Legendos paveikslėlis rodomas tik įjungus sluoksnį */
+.legend {
+  display: none;
+  margin-top: 0.4rem;
+  max-width: 100%;
+}
+.legend.visible {
+  display: block;
+}
+
+/* Paieškos laukelis žemėlapio kampe */
+.maplibregl-ctrl-geocoder {
+  min-width: 260px;
+}

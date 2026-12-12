@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Patikrinimų žemėlapis</title>
+
+    <!-- Bootstrap (išvaizda: skydelis, jungikliai, dialogas) -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe"
+      crossorigin="anonymous"
+    />
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- MapLibre GL JS -->
+    <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@6.22.0/dist/maplibre-gl.css" />
+    <!-- Import map: pasako naršyklei, iš kur imti "maplibre-gl", kai jo prašo matavimų įskiepis -->
+    <script type="importmap">
+      {
+        "imports": {
+          "maplibre-gl": "https://unpkg.com/maplibre-gl@6.22.0/dist/maplibre-gl.mjs"
+        }
+      }
+    </script>
+
+    <!-- PMTiles biblioteka (skaito .pmtiles failą dalimis) -->
+    <script src="https://unpkg.com/pmtiles@3.2.0/dist/pmtiles.js"></script>
+
+    <!-- 1 įskiepis: vietovardžių paieška (MapLibre Geocoder + OpenStreetMap Nominatim API) -->
+    <script src="https://unpkg.com/@maplibre/maplibre-gl-geocoder@1.10.0/dist/maplibre-gl-geocoder.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/@maplibre/maplibre-gl-geocoder@1.10.0/dist/maplibre-gl-geocoder.css" />
+
+    <!-- 2 įskiepis: atstumų ir plotų matavimas (maplibre-gl-terradraw) -->
+    <link rel="stylesheet" href="https://unpkg.com/@watergis/maplibre-gl-terradraw@1.17.0/dist/maplibre-gl-terradraw.css" />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="d-flex flex-column vh-100 overflow-hidden">
+    <nav class="navbar bg-body border-bottom shadow-sm px-4">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <span class="lh-sm">
+          Patikrinimų žemėlapis
+          <span class="d-block text-xs fw-normal fg-3">Patikrinami objektai ir jų statistika Lietuvos savivaldybėse</span>
+        </span>
+      </a>
+      <button type="button" class="btn-text btn-sm" data-bs-toggle="dialog" data-bs-target="#infoDialog">
+        Info
+      </button>
+    </nav>
+
+    <div class="d-flex flex-grow-1 overflow-hidden">
+      <aside class="sidebar flex-shrink-0 bg-body border-end overflow-y-auto p-4">
+        <!-- Foniniai žemėlapiai (1 praktinis darbas) -->
+        <section class="mb-6">
+          <h2 class="text-xs text-uppercase fw-semibold fg-3 mb-3">Foninis žemėlapis</h2>
+          <div class="d-flex flex-column gap-1">
+            <div class="form-field form-field-card">
+              <input class="radio radio-sm" name="basemap" type="radio" id="topografinis" value="topografinis" />
+              <label for="topografinis">Topografinis</label>
+            </div>
+            <div class="form-field form-field-card">
+              <input class="radio radio-sm" name="basemap" type="radio" id="gamtinis" value="gamtinis" />
+              <label for="gamtinis">Gamtinis</label>
+            </div>
+            <div class="form-field form-field-card">
+              <input class="radio radio-sm" name="basemap" type="radio" id="apzvalginis" value="apzvalginis" checked />
+              <label for="apzvalginis">Apžvalginis</label>
+            </div>
+          </div>
+        </section>
+
+        <!-- Teminiai žemėlapiai (2 praktinis darbas): 3 WMS + PMTiles -->
+        <section class="mb-6">
+          <h2 class="text-xs text-uppercase fw-semibold fg-3 mb-3">Teminiai žemėlapiai</h2>
+          <div class="d-flex flex-column gap-1">
+            <div class="form-field form-field-card">
+              <div class="switch switch-sm">
+                <input type="checkbox" class="wms" id="objektai" checked />
+              </div>
+              <div class="form-field-content">
+                <label for="objektai" class="fw-medium">Patikrinami objektai</label>
+                <small class="form-text">Mokyklos, darželiai, gydymo įstaigos, vaistinės, gaisrinės, policija (WMS).</small>
+                <img class="legend" alt="Legenda" />
+              </div>
+            </div>
+            <div class="form-field form-field-card">
+              <div class="switch switch-sm">
+                <input type="checkbox" class="wms" id="savivaldybes" />
+              </div>
+              <div class="form-field-content">
+                <label for="savivaldybes" class="fw-medium">Patikrintų objektų skaičius savivaldybėse</label>
+                <small class="form-text">Statistika savivaldybių pjūviu (WMS).</small>
+                <img class="legend" alt="Legenda" />
+              </div>
+            </div>
+            <div class="form-field form-field-card">
+              <div class="switch switch-sm">
+                <input type="checkbox" class="wms" id="upes" />
+              </div>
+              <div class="form-field-content">
+                <label for="upes" class="fw-medium">Lietuvos upės ir kanalai</label>
+                <small class="form-text">Kontekstinis, ne organizacijos sluoksnis (WMS).</small>
+                <img class="legend" alt="Legenda" />
+              </div>
+            </div>
+            <div class="form-field form-field-card">
+              <div class="switch switch-sm">
+                <input type="checkbox" id="savivaldybes3d" />
+              </div>
+              <div class="form-field-content">
+                <label for="savivaldybes3d" class="fw-medium">Savivaldybės 3D</label>
+                <small class="form-text">Aukštis ir spalva pagal objektų skaičių (PMTiles). Pakreipkite žemėlapį dešiniu pelės mygtuku.</small>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Teminis funkcionalumas: statistika iš PMTiles -->
+        <section>
+          <h2 class="text-xs text-uppercase fw-semibold fg-3 mb-3">Statistika matomoje teritorijoje</h2>
+          <div id="statistika" class="text-sm">Skaičiuojama...</div>
+        </section>
+      </aside>
+
+      <main id="map" class="flex-grow-1"></main>
+    </div>
+
+    <!-- Aprašomoji informacija -->
+    <dialog class="dialog" id="infoDialog" aria-labelledby="infoDialogLabel">
+      <div class="dialog-header">
+        <h1 class="dialog-title" id="infoDialogLabel">Patikrinimų žemėlapis</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Uždaryti"></button>
+      </div>
+      <div class="dialog-body">
+        <p class="fg-2">
+          Organizacija atlieka patikrinimus Lietuvoje ir viešina patikrinamus objektus bei jų statistiką savivaldybių
+          pjūviu. Duomenys saugomi PostgreSQL/PostGIS duomenų bazėje ir publikuojami per QGIS Server.
+        </p>
+
+        <h2 class="text-xs text-uppercase fw-semibold fg-3 mt-5 mb-2">Organizacija</h2>
+        <p class="text-sm mb-0">VU, kursas „Žemėlapių naršyklės ir elektroninės paslaugos“ (mokomasis projektas)</p>
+
+        <h2 class="text-xs text-uppercase fw-semibold fg-3 mt-5 mb-2">Foniniai žemėlapiai (Vector Tiles)</h2>
+        <ul class="list-unstyled text-sm mb-0">
+          <li><b>Topografinis</b> – darbui su detalia informacija</li>
+          <li><b>Gamtinis</b> – darbui lauko sąlygomis</li>
+          <li><b>Apžvalginis</b> – fonas teminei informacijai</li>
+          <li class="fg-3">Pagrindas: Nacionalinis vektorinis pagrindo žemėlapis (basemap.biip.lt)</li>
+        </ul>
+
+        <h2 class="text-xs text-uppercase fw-semibold fg-3 mt-5 mb-2">Teminiai duomenys</h2>
+        <ul class="list-unstyled text-sm mb-0">
+          <li><b>Patikrinami objektai</b> – 1055 objektai (7 tipai), WMS, QGIS Server</li>
+          <li><b>Patikrintų objektų skaičius savivaldybėse</b> – 60 savivaldybių, WMS, QGIS Server</li>
+          <li><b>Lietuvos upės ir kanalai</b> – kontekstinis sluoksnis, WMS, QGIS Server</li>
+          <li><b>Savivaldybės 3D</b> – tie patys savivaldybių duomenys PMTiles formatu</li>
+        </ul>
+
+        <h2 class="text-xs text-uppercase fw-semibold fg-3 mt-5 mb-2">Įrankiai</h2>
+        <ul class="list-unstyled text-sm mb-0">
+          <li>Vietovardžių paieška – MapLibre Geocoder, OpenStreetMap Nominatim API</li>
+          <li>Atstumų ir plotų matavimas – maplibre-gl-terradraw</li>
+          <li>Paspaudus ant žemėlapio rodoma objektų informacija (WMS GetFeatureInfo, PMTiles)</li>
+        </ul>
+
+        <h2 class="text-xs text-uppercase fw-semibold fg-3 mt-5 mb-2">Autorių teisės</h2>
+        <p class="text-sm mb-0">
+          © OpenStreetMap contributors (ODbL), © geoBoundaries, © Nacionalinis vektorinis pagrindo žemėlapis,
+          © OpenMapTiles. Sukurta su MapLibre GL JS ir Bootstrap.
+        </p>
+
+        <h2 class="text-xs text-uppercase fw-semibold fg-3 mt-5 mb-2">Autorė</h2>
+        <p class="text-sm mb-0">Lina Erlickienė, 2026</p>
+      </div>
+      <div class="dialog-footer">
+        <button type="button" class="btn-solid theme-primary" data-bs-dismiss="dialog">Uždaryti</button>
+      </div>
+    </dialog>
+
+    <script type="module" src="map.js"></script>
+  </body>
+</html>
