@@ -7,7 +7,7 @@ Lina Erlickienė, VU, „Žemėlapių naršyklės ir elektroninės paslaugos“.
 | Failas | Kas tai |
 |---|---|
 | `savivaldybes.qgs` | WMS „Patikrinimų statistika savivaldybėse“: plotai, **kiekybinė** skalė (Graduated, Natural Breaks, 5 klasės) + užrašai |
-| `objektai.qgs` | WMS „Patikrinami objektai“: taškai, **kokybinė** skalė (Categorized pagal objekto tipą) + užrašai, matomi nuo 1:100 000 |
+| `objektai.qgs` | WMS „Objektai“: taškai, rodomi 4 tipai (filtras), **kokybinė** skalė (Categorized pagal objekto tipą) + užrašai, matomi nuo 1:100 000 |
 | `upes.qgs` | WMS „Lietuvos upės ir kanalai“: linijos, Categorized (upė / kanalas) + užrašai palei liniją |
 | `savivaldybes.pmtiles` | Savivaldybių vektorinės kaladėlės (PMTiles, EPSG:3857, zoom 4–12; laukai `pavadinimas`, `iso`, `objektu_sk`) |
 | `docker-compose.yml` | QGIS Server (`camptocamp/qgis-server`) + nginx konteineriai |
@@ -17,8 +17,8 @@ Lina Erlickienė, VU, „Žemėlapių naršyklės ir elektroninės paslaugos“.
 ## Duomenų bazė
 
 PostgreSQL + PostGIS, DB `studijos_zemelapiu_narsykles`, EPSG:3346:
-- `savivaldybes` (MultiPolygon, 60) – geoBoundaries ADM2, `objektu_sk` = objektų skaičius savivaldybėje;
-- `objektai` (Point, 1055) – OSM (Geofabrik) mokyklos, darželiai, ligoninės, gydytojai, vaistinės, gaisrinės, policija;
+- `savivaldybes` (MultiPolygon, 60) – geoBoundaries ADM2, `objektu_sk` = rodomų objektų (4 tipų) skaičius savivaldybėje;
+- `objektai` (Point, 1055) – OSM (Geofabrik) objektai; WMS paslauga filtru rodo 4 tipus (178): mokyklos, ligoninės, gaisrinės, policija;
 - `upes` (MultiLineString, 3241) – OSM (Geofabrik) upės ir kanalai.
 
 Projektuose prisijungimas nurodytas tik kaip `service='qgis_server_docker'`, todėl juose nėra slaptažodžių.

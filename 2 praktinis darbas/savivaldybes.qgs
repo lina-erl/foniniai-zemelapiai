@@ -1,5 +1,5 @@
 <!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
-<qgis saveUser="Lina" projectname="" saveDateTime="2026-11-21T18:35:16" saveUserFull="Lina" version="3.34.10-Prizren">
+<qgis saveUserFull="Lina" saveDateTime="2026-12-12T13:00:36" version="3.34.10-Prizren" projectname="" saveUser="Lina">
   <homePath path=""/>
   <title></title>
   <transaction mode="Disabled"/>
@@ -17,12 +17,12 @@
       <geographicflag>false</geographicflag>
     </spatialrefsys>
   </projectCrs>
-  <elevation-shading-renderer hillshading-is-multidirectional="0" edl-distance="0.5" hillshading-is-active="0" light-altitude="45" edl-strength="1000" is-active="0" edl-distance-unit="0" edl-is-active="1" hillshading-z-factor="1" light-azimuth="315" combined-method="0"/>
+  <elevation-shading-renderer light-altitude="45" edl-distance-unit="0" is-active="0" hillshading-is-multidirectional="0" edl-distance="0.5" hillshading-z-factor="1" light-azimuth="315" hillshading-is-active="0" edl-strength="1000" combined-method="0" edl-is-active="1"/>
   <layer-tree-group>
     <customproperties>
       <Option/>
     </customproperties>
-    <layer-tree-layer providerKey="postgres" id="savivaldybes_84e1e2a0_8d8e_4e36_a872_3d30f2afe9b9" checked="Qt::Checked" source="service='qgis_server_docker' key='id' srid=3346 type=MultiPolygon checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;savivaldybes&quot; (geom)" expanded="1" legend_exp="" name="savivaldybes" patch_size="-1,-1" legend_split_behavior="0">
+    <layer-tree-layer source="service='qgis_server_docker' key='id' srid=3346 type=MultiPolygon checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;savivaldybes&quot; (geom)" checked="Qt::Checked" expanded="1" patch_size="-1,-1" id="savivaldybes_84e1e2a0_8d8e_4e36_a872_3d30f2afe9b9" providerKey="postgres" legend_exp="" legend_split_behavior="0" name="savivaldybes">
       <customproperties>
         <Option/>
       </customproperties>
@@ -31,73 +31,14 @@
       <item>savivaldybes_84e1e2a0_8d8e_4e36_a872_3d30f2afe9b9</item>
     </custom-order>
   </layer-tree-group>
-  <snapping-settings maxScale="0" scaleDependencyMode="0" tolerance="12" enabled="0" self-snapping="0" minScale="0" intersection-snapping="0" mode="2" type="1" unit="1">
+  <snapping-settings minScale="0" intersection-snapping="0" maxScale="0" mode="2" enabled="0" scaleDependencyMode="0" unit="1" type="1" tolerance="12" self-snapping="0">
     <individual-layer-settings>
-      <layer-setting units="1" maxScale="0" tolerance="12" id="savivaldybes_84e1e2a0_8d8e_4e36_a872_3d30f2afe9b9" enabled="0" minScale="0" type="1"/>
+      <layer-setting minScale="0" maxScale="0" units="1" enabled="0" id="savivaldybes_84e1e2a0_8d8e_4e36_a872_3d30f2afe9b9" type="1" tolerance="12"/>
     </individual-layer-settings>
   </snapping-settings>
   <relations/>
   <polymorphicRelations/>
-  <mapcanvas annotationsVisible="1" name="theMapCanvas">
-    <units>meters</units>
-    <extent>
-      <xmin>276648.40347349958028644</xmin>
-      <ymin>5814326.46870726067572832</ymin>
-      <xmax>708615.85424022539518774</xmax>
-      <ymax>6417611.2833740683272481</ymax>
-    </extent>
-    <rotation>0</rotation>
-    <destinationsrs>
-      <spatialrefsys nativeFormat="Wkt">
-        <wkt>PROJCRS["LKS94 / Lithuania TM",BASEGEOGCRS["LKS94",DATUM["Lithuania 1994 (ETRS89)",ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4669]],CONVERSION["Lithuania 1994",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",24,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9998,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["northing (X)",north,ORDER[1],LENGTHUNIT["metre",1]],AXIS["easting (Y)",east,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Lithuania - onshore and offshore."],BBOX[53.89,19.02,56.45,26.82]],ID["EPSG",3346]]</wkt>
-        <proj4>+proj=tmerc +lat_0=0 +lon_0=24 +k=0.9998 +x_0=500000 +y_0=0 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs</proj4>
-        <srsid>1304</srsid>
-        <srid>3346</srid>
-        <authid>EPSG:3346</authid>
-        <description>LKS94 / Lithuania TM</description>
-        <projectionacronym>tmerc</projectionacronym>
-        <ellipsoidacronym>EPSG:7019</ellipsoidacronym>
-        <geographicflag>false</geographicflag>
-      </spatialrefsys>
-    </destinationsrs>
-    <rendermaptile>0</rendermaptile>
-    <expressionContextScope/>
-  </mapcanvas>
-  <projectModels/>
-  <legend updateDrawingOrder="true">
-    <legendlayer checked="Qt::Checked" open="true" showFeatureCount="0" name="savivaldybes" drawingOrder="-1">
-      <filegroup hidden="false" open="true">
-        <legendlayerfile visible="1" isInOverview="0" layerid="savivaldybes_84e1e2a0_8d8e_4e36_a872_3d30f2afe9b9"/>
-      </filegroup>
-    </legendlayer>
-  </legend>
-  <mapViewDocks/>
-  <mapcanvas annotationsVisible="1" name="mAreaCanvas">
-    <units>degrees</units>
-    <extent>
-      <xmin>179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368</xmin>
-      <ymin>179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368</ymin>
-      <xmax>-179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368</xmax>
-      <ymax>-179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368</ymax>
-    </extent>
-    <rotation>0</rotation>
-    <destinationsrs>
-      <spatialrefsys nativeFormat="Wkt">
-        <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
-        <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
-        <srsid>3452</srsid>
-        <srid>4326</srid>
-        <authid>EPSG:4326</authid>
-        <description>WGS 84</description>
-        <projectionacronym>longlat</projectionacronym>
-        <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
-        <geographicflag>true</geographicflag>
-      </spatialrefsys>
-    </destinationsrs>
-    <rendermaptile>0</rendermaptile>
-    <expressionContextScope/>
-  </mapcanvas>
-  <main-annotation-layer legendPlaceholderImage="" styleCategories="AllStyleCategories" hasScaleBasedVisibilityFlag="0" maxScale="0" autoRefreshMode="Disabled" refreshOnNotifyMessage="" minScale="1e+08" autoRefreshTime="0" type="annotation" refreshOnNotifyEnabled="0">
+  <main-annotation-layer minScale="1e+08" maxScale="0" refreshOnNotifyMessage="" hasScaleBasedVisibilityFlag="0" autoRefreshTime="0" type="annotation" styleCategories="AllStyleCategories" legendPlaceholderImage="" autoRefreshMode="Disabled" refreshOnNotifyEnabled="0">
     <id>Annotations_f3836efa_64d0_4c33_b38c_cecd1546af7c</id>
     <datasource></datasource>
     <keywordList>
@@ -158,19 +99,7 @@
     <paintEffect/>
   </main-annotation-layer>
   <projectlayers>
-    <maplayer readOnly="0" refreshOnNotifyEnabled="0" styleCategories="AllStyleCategories" type="vector" legendPlaceholderImage="" labelsEnabled="1" hasScaleBasedVisibilityFlag="0" simplifyMaxScale="1" maxScale="0" autoRefreshTime="0" simplifyLocal="1" wkbType="MultiPolygon" autoRefreshMode="Disabled" geometry="Polygon" simplifyAlgorithm="0" simplifyDrawingTol="1" symbologyReferenceScale="-1" minScale="100000000" simplifyDrawingHints="1" refreshOnNotifyMessage="">
-      <extent>
-        <xmin>306489.51722235238412395</xmin>
-        <ymin>5973290.81242802366614342</ymin>
-        <xmax>680103.44716956082265824</xmax>
-        <ymax>6257815.20578584261238575</ymax>
-      </extent>
-      <wgs84extent>
-        <xmin>20.86368604716441411</xmin>
-        <ymin>53.8612349635062202</ymin>
-        <xmax>26.91935034768470913</xmax>
-        <ymax>56.45356312630406137</ymax>
-      </wgs84extent>
+    <maplayer readOnly="0" simplifyLocal="1" refreshOnNotifyMessage="" simplifyMaxScale="1" autoRefreshTime="0" hasScaleBasedVisibilityFlag="0" styleCategories="AllStyleCategories" type="vector" simplifyAlgorithm="0" autoRefreshMode="Disabled" labelsEnabled="1" simplifyDrawingHints="1" refreshOnNotifyEnabled="0" wkbType="MultiPolygon" maxScale="0" minScale="100000000" symbologyReferenceScale="-1" simplifyDrawingTol="1" legendPlaceholderImage="" geometry="Polygon">
       <id>savivaldybes_84e1e2a0_8d8e_4e36_a872_3d30f2afe9b9</id>
       <datasource>service='qgis_server_docker' key='id' srid=3346 type=MultiPolygon checkPrimaryKeyUnicity='1' table="public"."savivaldybes" (geom)</datasource>
       <shortname>savivaldybes</shortname>
@@ -229,7 +158,7 @@
           </spatialrefsys>
         </crs>
         <extent>
-          <spatial miny="179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368" minx="179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368" dimensions="2" maxx="-179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368" minz="0" maxz="0" crs="EPSG:3346" maxy="-179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368"/>
+          <spatial maxy="-179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368" dimensions="2" maxz="0" minz="0" miny="179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368" crs="EPSG:3346" minx="179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368" maxx="-179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368"/>
           <temporal>
             <period>
               <start></start>
@@ -254,13 +183,13 @@
         <Searchable>1</Searchable>
         <Private>0</Private>
       </flags>
-      <temporal durationField="id" accumulate="0" startField="" endField="" startExpression="" fixedDuration="0" enabled="0" mode="0" limitMode="0" durationUnit="min" endExpression="">
+      <temporal limitMode="0" durationUnit="min" startExpression="" mode="0" durationField="id" enabled="0" startField="" accumulate="0" fixedDuration="0" endField="" endExpression="">
         <fixedRange>
           <start></start>
           <end></end>
         </fixedRange>
       </temporal>
-      <elevation zscale="1" clamping="Terrain" binding="Centroid" symbology="Line" extrusionEnabled="0" respectLayerSymbol="1" zoffset="0" type="IndividualFeatures" showMarkerSymbolInSurfacePlots="0" extrusion="0">
+      <elevation zscale="1" zoffset="0" binding="Centroid" symbology="Line" respectLayerSymbol="1" extrusionEnabled="0" clamping="Terrain" showMarkerSymbolInSurfacePlots="0" extrusion="0" type="IndividualFeatures">
         <data-defined-properties>
           <Option type="Map">
             <Option value="" type="QString" name="name"/>
@@ -269,7 +198,7 @@
           </Option>
         </data-defined-properties>
         <profileLineSymbol>
-          <symbol alpha="1" frame_rate="10" force_rhr="0" type="line" is_animated="0" name="" clip_to_extent="1">
+          <symbol alpha="1" frame_rate="10" force_rhr="0" type="line" name="" is_animated="0" clip_to_extent="1">
             <data_defined_properties>
               <Option type="Map">
                 <Option value="" type="QString" name="name"/>
@@ -277,7 +206,7 @@
                 <Option value="collection" type="QString" name="type"/>
               </Option>
             </data_defined_properties>
-            <layer locked="0" id="{6949aa92-0de8-426e-8bb9-c936131a4d8e}" class="SimpleLine" enabled="1" pass="0">
+            <layer locked="0" class="SimpleLine" enabled="1" pass="0" id="{6949aa92-0de8-426e-8bb9-c936131a4d8e}">
               <Option type="Map">
                 <Option value="0" type="QString" name="align_dash_pattern"/>
                 <Option value="square" type="QString" name="capstyle"/>
@@ -318,7 +247,7 @@
           </symbol>
         </profileLineSymbol>
         <profileFillSymbol>
-          <symbol alpha="1" frame_rate="10" force_rhr="0" type="fill" is_animated="0" name="" clip_to_extent="1">
+          <symbol alpha="1" frame_rate="10" force_rhr="0" type="fill" name="" is_animated="0" clip_to_extent="1">
             <data_defined_properties>
               <Option type="Map">
                 <Option value="" type="QString" name="name"/>
@@ -326,7 +255,7 @@
                 <Option value="collection" type="QString" name="type"/>
               </Option>
             </data_defined_properties>
-            <layer locked="0" id="{abf53937-8f26-4c29-b8af-16f635be2685}" class="SimpleFill" enabled="1" pass="0">
+            <layer locked="0" class="SimpleFill" enabled="1" pass="0" id="{abf53937-8f26-4c29-b8af-16f635be2685}">
               <Option type="Map">
                 <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
                 <Option value="255,158,23,255" type="QString" name="color"/>
@@ -351,7 +280,7 @@
           </symbol>
         </profileFillSymbol>
         <profileMarkerSymbol>
-          <symbol alpha="1" frame_rate="10" force_rhr="0" type="marker" is_animated="0" name="" clip_to_extent="1">
+          <symbol alpha="1" frame_rate="10" force_rhr="0" type="marker" name="" is_animated="0" clip_to_extent="1">
             <data_defined_properties>
               <Option type="Map">
                 <Option value="" type="QString" name="name"/>
@@ -359,7 +288,7 @@
                 <Option value="collection" type="QString" name="type"/>
               </Option>
             </data_defined_properties>
-            <layer locked="0" id="{e366dd44-c370-44ae-aeb3-bff409df0790}" class="SimpleMarker" enabled="1" pass="0">
+            <layer locked="0" class="SimpleMarker" enabled="1" pass="0" id="{e366dd44-c370-44ae-aeb3-bff409df0790}">
               <Option type="Map">
                 <Option value="0" type="QString" name="angle"/>
                 <Option value="square" type="QString" name="cap_style"/>
@@ -392,16 +321,16 @@
           </symbol>
         </profileMarkerSymbol>
       </elevation>
-      <renderer-v2 graduatedMethod="GraduatedColor" symbollevels="0" enableorderby="0" attr="objektu_sk" referencescale="-1" type="graduatedSymbol" forceraster="0">
+      <renderer-v2 enableorderby="0" symbollevels="0" referencescale="-1" forceraster="0" type="graduatedSymbol" graduatedMethod="GraduatedColor" attr="objektu_sk">
         <ranges>
-          <range uuid="{877db2ed-5be4-4afa-9306-87dae30e8cb6}" label="3 - 8" render="true" upper="8.000000000000000" symbol="0" lower="3.000000000000000"/>
-          <range uuid="{f9287e78-7409-46b4-ba2b-12f0a40e6b68}" label="8 - 17" render="true" upper="17.000000000000000" symbol="1" lower="8.000000000000000"/>
-          <range uuid="{927ae429-aa98-43c7-8558-ac3af62f1629}" label="17 - 28" render="true" upper="28.000000000000000" symbol="2" lower="17.000000000000000"/>
-          <range uuid="{0ef539dc-6b19-49ff-9c11-c5280b4b1a42}" label="28 - 149" render="true" upper="149.000000000000000" symbol="3" lower="28.000000000000000"/>
-          <range uuid="{8947dc95-621d-42b7-a59d-dfe987ba684d}" label="149 - 250" render="true" upper="250.000000000000000" symbol="4" lower="149.000000000000000"/>
+          <range symbol="0" label="0 - 1" uuid="{9853aa7d-d138-442f-9864-5969c8297c4e}" upper="1.000000000000000" lower="0.000000000000000" render="true"/>
+          <range symbol="1" label="1 - 3" uuid="{b622e3e9-de7f-4041-a6e0-80a8755431f6}" upper="3.000000000000000" lower="1.000000000000000" render="true"/>
+          <range symbol="2" label="3 - 5" uuid="{a2132f0e-c24c-446e-abb3-50ee11a41c45}" upper="5.000000000000000" lower="3.000000000000000" render="true"/>
+          <range symbol="3" label="5 - 11" uuid="{a6ceb1c6-ba92-422a-a362-35269ab9130e}" upper="11.000000000000000" lower="5.000000000000000" render="true"/>
+          <range symbol="4" label="11 - 41" uuid="{efa941b6-9a40-45cf-b46f-af15802b74fa}" upper="41.000000000000000" lower="11.000000000000000" render="true"/>
         </ranges>
         <symbols>
-          <symbol alpha="1" frame_rate="10" force_rhr="0" type="fill" is_animated="0" name="0" clip_to_extent="1">
+          <symbol alpha="1" frame_rate="10" force_rhr="0" type="fill" name="0" is_animated="0" clip_to_extent="1">
             <data_defined_properties>
               <Option type="Map">
                 <Option value="" type="QString" name="name"/>
@@ -409,7 +338,7 @@
                 <Option value="collection" type="QString" name="type"/>
               </Option>
             </data_defined_properties>
-            <layer locked="0" id="{cd6f0a5e-75f7-4e14-a180-66bed5e3a5b7}" class="SimpleFill" enabled="1" pass="0">
+            <layer locked="0" class="SimpleFill" enabled="1" pass="0" id="{cd6f0a5e-75f7-4e14-a180-66bed5e3a5b7}">
               <Option type="Map">
                 <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
                 <Option value="247,251,255,255" type="QString" name="color"/>
@@ -432,7 +361,7 @@
               </data_defined_properties>
             </layer>
           </symbol>
-          <symbol alpha="1" frame_rate="10" force_rhr="0" type="fill" is_animated="0" name="1" clip_to_extent="1">
+          <symbol alpha="1" frame_rate="10" force_rhr="0" type="fill" name="1" is_animated="0" clip_to_extent="1">
             <data_defined_properties>
               <Option type="Map">
                 <Option value="" type="QString" name="name"/>
@@ -440,7 +369,7 @@
                 <Option value="collection" type="QString" name="type"/>
               </Option>
             </data_defined_properties>
-            <layer locked="0" id="{cd6f0a5e-75f7-4e14-a180-66bed5e3a5b7}" class="SimpleFill" enabled="1" pass="0">
+            <layer locked="0" class="SimpleFill" enabled="1" pass="0" id="{cd6f0a5e-75f7-4e14-a180-66bed5e3a5b7}">
               <Option type="Map">
                 <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
                 <Option value="200,220,240,255" type="QString" name="color"/>
@@ -463,7 +392,7 @@
               </data_defined_properties>
             </layer>
           </symbol>
-          <symbol alpha="1" frame_rate="10" force_rhr="0" type="fill" is_animated="0" name="2" clip_to_extent="1">
+          <symbol alpha="1" frame_rate="10" force_rhr="0" type="fill" name="2" is_animated="0" clip_to_extent="1">
             <data_defined_properties>
               <Option type="Map">
                 <Option value="" type="QString" name="name"/>
@@ -471,7 +400,7 @@
                 <Option value="collection" type="QString" name="type"/>
               </Option>
             </data_defined_properties>
-            <layer locked="0" id="{cd6f0a5e-75f7-4e14-a180-66bed5e3a5b7}" class="SimpleFill" enabled="1" pass="0">
+            <layer locked="0" class="SimpleFill" enabled="1" pass="0" id="{cd6f0a5e-75f7-4e14-a180-66bed5e3a5b7}">
               <Option type="Map">
                 <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
                 <Option value="115,178,216,255" type="QString" name="color"/>
@@ -494,7 +423,7 @@
               </data_defined_properties>
             </layer>
           </symbol>
-          <symbol alpha="1" frame_rate="10" force_rhr="0" type="fill" is_animated="0" name="3" clip_to_extent="1">
+          <symbol alpha="1" frame_rate="10" force_rhr="0" type="fill" name="3" is_animated="0" clip_to_extent="1">
             <data_defined_properties>
               <Option type="Map">
                 <Option value="" type="QString" name="name"/>
@@ -502,7 +431,7 @@
                 <Option value="collection" type="QString" name="type"/>
               </Option>
             </data_defined_properties>
-            <layer locked="0" id="{cd6f0a5e-75f7-4e14-a180-66bed5e3a5b7}" class="SimpleFill" enabled="1" pass="0">
+            <layer locked="0" class="SimpleFill" enabled="1" pass="0" id="{cd6f0a5e-75f7-4e14-a180-66bed5e3a5b7}">
               <Option type="Map">
                 <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
                 <Option value="41,121,185,255" type="QString" name="color"/>
@@ -525,7 +454,7 @@
               </data_defined_properties>
             </layer>
           </symbol>
-          <symbol alpha="1" frame_rate="10" force_rhr="0" type="fill" is_animated="0" name="4" clip_to_extent="1">
+          <symbol alpha="1" frame_rate="10" force_rhr="0" type="fill" name="4" is_animated="0" clip_to_extent="1">
             <data_defined_properties>
               <Option type="Map">
                 <Option value="" type="QString" name="name"/>
@@ -533,7 +462,7 @@
                 <Option value="collection" type="QString" name="type"/>
               </Option>
             </data_defined_properties>
-            <layer locked="0" id="{cd6f0a5e-75f7-4e14-a180-66bed5e3a5b7}" class="SimpleFill" enabled="1" pass="0">
+            <layer locked="0" class="SimpleFill" enabled="1" pass="0" id="{cd6f0a5e-75f7-4e14-a180-66bed5e3a5b7}">
               <Option type="Map">
                 <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
                 <Option value="8,48,107,255" type="QString" name="color"/>
@@ -558,7 +487,7 @@
           </symbol>
         </symbols>
         <source-symbol>
-          <symbol alpha="1" frame_rate="10" force_rhr="0" type="fill" is_animated="0" name="0" clip_to_extent="1">
+          <symbol alpha="1" frame_rate="10" force_rhr="0" type="fill" name="0" is_animated="0" clip_to_extent="1">
             <data_defined_properties>
               <Option type="Map">
                 <Option value="" type="QString" name="name"/>
@@ -566,7 +495,7 @@
                 <Option value="collection" type="QString" name="type"/>
               </Option>
             </data_defined_properties>
-            <layer locked="0" id="{cd6f0a5e-75f7-4e14-a180-66bed5e3a5b7}" class="SimpleFill" enabled="1" pass="0">
+            <layer locked="0" class="SimpleFill" enabled="1" pass="0" id="{cd6f0a5e-75f7-4e14-a180-66bed5e3a5b7}">
               <Option type="Map">
                 <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
                 <Option value="232,113,141,255" type="QString" name="color"/>
@@ -602,8 +531,8 @@
           </Option>
         </colorramp>
         <classificationMethod id="Jenks">
-          <symmetricMode astride="0" enabled="0" symmetrypoint="0"/>
-          <labelFormat format="%1 - %2" labelprecision="1" trimtrailingzeroes="1"/>
+          <symmetricMode enabled="0" astride="0" symmetrypoint="0"/>
+          <labelFormat format="%1 - %2" trimtrailingzeroes="1" labelprecision="4"/>
           <parameters>
             <Option/>
           </parameters>
@@ -615,7 +544,7 @@
       <selection mode="Default">
         <selectionColor invalid="1"/>
         <selectionSymbol>
-          <symbol alpha="1" frame_rate="10" force_rhr="0" type="fill" is_animated="0" name="" clip_to_extent="1">
+          <symbol alpha="1" frame_rate="10" force_rhr="0" type="fill" name="" is_animated="0" clip_to_extent="1">
             <data_defined_properties>
               <Option type="Map">
                 <Option value="" type="QString" name="name"/>
@@ -623,7 +552,7 @@
                 <Option value="collection" type="QString" name="type"/>
               </Option>
             </data_defined_properties>
-            <layer locked="0" id="{3903164a-657b-4ee0-a5fb-0812fe3e6a79}" class="SimpleFill" enabled="1" pass="0">
+            <layer locked="0" class="SimpleFill" enabled="1" pass="0" id="{3903164a-657b-4ee0-a5fb-0812fe3e6a79}">
               <Option type="Map">
                 <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
                 <Option value="0,0,255,255" type="QString" name="color"/>
@@ -650,12 +579,12 @@
       </selection>
       <labeling type="simple">
         <settings calloutType="simple">
-          <text-style multilineHeightUnit="Percentage" textOpacity="1" previewBkgrdColor="255,255,255,255" fontWeight="50" namedStyle="Regular" fontItalic="0" fontStrikeout="0" allowHtml="0" textColor="50,50,50,255" forcedItalic="0" isExpression="0" fontLetterSpacing="0" capitalization="0" multilineHeight="1" fontFamily="Arial" forcedBold="0" fontSizeUnit="Point" fontSizeMapUnitScale="3x:0,0,0,0,0,0" fontUnderline="0" fontWordSpacing="0" useSubstitutions="0" fontKerning="1" textOrientation="horizontal" fieldName="shapename" fontSize="8" blendMode="0" legendString="Aa">
+          <text-style fontItalic="0" textOpacity="1" namedStyle="Regular" fontUnderline="0" fontSize="8" forcedBold="0" fontLetterSpacing="0" fontStrikeout="0" allowHtml="0" fontWeight="50" multilineHeightUnit="Percentage" useSubstitutions="0" textOrientation="horizontal" blendMode="0" previewBkgrdColor="255,255,255,255" forcedItalic="0" fontKerning="1" fontWordSpacing="0" multilineHeight="1" isExpression="0" textColor="50,50,50,255" fontSizeUnit="Point" fontFamily="Arial" capitalization="0" legendString="Aa" fontSizeMapUnitScale="3x:0,0,0,0,0,0" fieldName="shapename">
             <families/>
-            <text-buffer bufferBlendMode="0" bufferDraw="1" bufferNoFill="1" bufferSize="1" bufferSizeMapUnitScale="3x:0,0,0,0,0,0" bufferSizeUnits="MM" bufferColor="250,250,250,255" bufferOpacity="1" bufferJoinStyle="128"/>
-            <text-mask maskSize2="1.5" maskSize="1.5" maskJoinStyle="128" maskSizeUnits="MM" maskOpacity="1" maskType="0" maskedSymbolLayers="" maskEnabled="0" maskSizeMapUnitScale="3x:0,0,0,0,0,0"/>
-            <background shapeRadiiUnit="Point" shapeOffsetX="0" shapeOffsetMapUnitScale="3x:0,0,0,0,0,0" shapeRadiiX="0" shapeRadiiMapUnitScale="3x:0,0,0,0,0,0" shapeOffsetUnit="Point" shapeBorderWidth="0" shapeBorderWidthMapUnitScale="3x:0,0,0,0,0,0" shapeRotationType="0" shapeRotation="0" shapeSizeMapUnitScale="3x:0,0,0,0,0,0" shapeSVGFile="" shapeSizeUnit="Point" shapeRadiiY="0" shapeBorderWidthUnit="Point" shapeBlendMode="0" shapeBorderColor="128,128,128,255" shapeSizeType="0" shapeOffsetY="0" shapeSizeY="0" shapeJoinStyle="64" shapeSizeX="0" shapeType="0" shapeDraw="0" shapeFillColor="255,255,255,255" shapeOpacity="1">
-              <symbol alpha="1" frame_rate="10" force_rhr="0" type="marker" is_animated="0" name="markerSymbol" clip_to_extent="1">
+            <text-buffer bufferJoinStyle="128" bufferColor="250,250,250,255" bufferSizeMapUnitScale="3x:0,0,0,0,0,0" bufferBlendMode="0" bufferSize="1" bufferOpacity="1" bufferNoFill="1" bufferDraw="1" bufferSizeUnits="MM"/>
+            <text-mask maskEnabled="0" maskSize="1.5" maskOpacity="1" maskSize2="1.5" maskSizeUnits="MM" maskedSymbolLayers="" maskSizeMapUnitScale="3x:0,0,0,0,0,0" maskJoinStyle="128" maskType="0"/>
+            <background shapeRotation="0" shapeType="0" shapeSVGFile="" shapeBorderWidthUnit="Point" shapeSizeY="0" shapeOffsetX="0" shapeRadiiMapUnitScale="3x:0,0,0,0,0,0" shapeBorderWidthMapUnitScale="3x:0,0,0,0,0,0" shapeBorderColor="128,128,128,255" shapeOpacity="1" shapeOffsetUnit="Point" shapeRadiiX="0" shapeSizeX="0" shapeOffsetY="0" shapeJoinStyle="64" shapeBorderWidth="0" shapeOffsetMapUnitScale="3x:0,0,0,0,0,0" shapeRadiiUnit="Point" shapeRotationType="0" shapeFillColor="255,255,255,255" shapeDraw="0" shapeRadiiY="0" shapeBlendMode="0" shapeSizeUnit="Point" shapeSizeType="0" shapeSizeMapUnitScale="3x:0,0,0,0,0,0">
+              <symbol alpha="1" frame_rate="10" force_rhr="0" type="marker" name="markerSymbol" is_animated="0" clip_to_extent="1">
                 <data_defined_properties>
                   <Option type="Map">
                     <Option value="" type="QString" name="name"/>
@@ -663,7 +592,7 @@
                     <Option value="collection" type="QString" name="type"/>
                   </Option>
                 </data_defined_properties>
-                <layer locked="0" id="" class="SimpleMarker" enabled="1" pass="0">
+                <layer locked="0" class="SimpleMarker" enabled="1" pass="0" id="">
                   <Option type="Map">
                     <Option value="0" type="QString" name="angle"/>
                     <Option value="square" type="QString" name="cap_style"/>
@@ -694,7 +623,7 @@
                   </data_defined_properties>
                 </layer>
               </symbol>
-              <symbol alpha="1" frame_rate="10" force_rhr="0" type="fill" is_animated="0" name="fillSymbol" clip_to_extent="1">
+              <symbol alpha="1" frame_rate="10" force_rhr="0" type="fill" name="fillSymbol" is_animated="0" clip_to_extent="1">
                 <data_defined_properties>
                   <Option type="Map">
                     <Option value="" type="QString" name="name"/>
@@ -702,7 +631,7 @@
                     <Option value="collection" type="QString" name="type"/>
                   </Option>
                 </data_defined_properties>
-                <layer locked="0" id="" class="SimpleFill" enabled="1" pass="0">
+                <layer locked="0" class="SimpleFill" enabled="1" pass="0" id="">
                   <Option type="Map">
                     <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale"/>
                     <Option value="255,255,255,255" type="QString" name="color"/>
@@ -726,7 +655,7 @@
                 </layer>
               </symbol>
             </background>
-            <shadow shadowOffsetAngle="135" shadowRadiusUnit="MM" shadowColor="0,0,0,255" shadowRadiusAlphaOnly="0" shadowOffsetGlobal="1" shadowDraw="0" shadowOffsetDist="1" shadowOffsetUnit="MM" shadowOffsetMapUnitScale="3x:0,0,0,0,0,0" shadowRadiusMapUnitScale="3x:0,0,0,0,0,0" shadowOpacity="0.69999999999999996" shadowScale="100" shadowUnder="0" shadowBlendMode="6" shadowRadius="1.5"/>
+            <shadow shadowOffsetDist="1" shadowOffsetMapUnitScale="3x:0,0,0,0,0,0" shadowBlendMode="6" shadowUnder="0" shadowDraw="0" shadowOffsetAngle="135" shadowOpacity="0.69999999999999996" shadowOffsetGlobal="1" shadowRadiusMapUnitScale="3x:0,0,0,0,0,0" shadowColor="0,0,0,255" shadowRadius="1.5" shadowRadiusUnit="MM" shadowScale="100" shadowOffsetUnit="MM" shadowRadiusAlphaOnly="0"/>
             <dd_properties>
               <Option type="Map">
                 <Option value="" type="QString" name="name"/>
@@ -736,9 +665,9 @@
             </dd_properties>
             <substitutions/>
           </text-style>
-          <text-format decimals="3" plussign="0" useMaxLineLengthForAutoWrap="1" rightDirectionSymbol=">" formatNumbers="0" addDirectionSymbol="0" placeDirectionSymbol="0" leftDirectionSymbol="&lt;" autoWrapLength="0" wrapChar="" multilineAlign="3" reverseDirectionSymbol="0"/>
-          <placement geometryGeneratorType="PointGeometry" polygonPlacementFlags="2" placement="0" lineAnchorPercent="0.5" repeatDistanceUnits="MM" lineAnchorType="0" fitInPolygonOnly="0" placementFlags="10" maxCurvedCharAngleIn="25" rotationAngle="0" priority="5" yOffset="0" maxCurvedCharAngleOut="-25" lineAnchorTextPoint="FollowPlacement" overrunDistance="0" rotationUnit="AngleDegrees" labelOffsetMapUnitScale="3x:0,0,0,0,0,0" overrunDistanceMapUnitScale="3x:0,0,0,0,0,0" dist="0" distMapUnitScale="3x:0,0,0,0,0,0" distUnits="MM" repeatDistanceMapUnitScale="3x:0,0,0,0,0,0" centroidWhole="0" overrunDistanceUnit="MM" lineAnchorClipping="0" preserveRotation="1" geometryGeneratorEnabled="0" allowDegraded="0" offsetType="0" quadOffset="4" predefinedPositionOrder="TR,TL,BR,BL,R,L,TSR,BSR" layerType="PolygonGeometry" xOffset="0" overlapHandling="PreventOverlap" centroidInside="0" geometryGenerator="" offsetUnits="MM" repeatDistance="0"/>
-          <rendering scaleVisibility="0" fontLimitPixelSize="0" zIndex="0" upsidedownLabels="0" fontMaxPixelSize="10000" scaleMin="0" maxNumLabels="2000" limitNumLabels="0" labelPerPart="0" obstacleType="1" scaleMax="0" obstacleFactor="1" minFeatureSize="0" mergeLines="0" obstacle="1" unplacedVisibility="0" drawLabels="1" fontMinPixelSize="3"/>
+          <text-format autoWrapLength="0" leftDirectionSymbol="&lt;" addDirectionSymbol="0" useMaxLineLengthForAutoWrap="1" rightDirectionSymbol=">" wrapChar="" formatNumbers="0" plussign="0" placeDirectionSymbol="0" reverseDirectionSymbol="0" decimals="3" multilineAlign="3"/>
+          <placement layerType="PolygonGeometry" placementFlags="10" overrunDistance="0" polygonPlacementFlags="2" repeatDistanceMapUnitScale="3x:0,0,0,0,0,0" overrunDistanceMapUnitScale="3x:0,0,0,0,0,0" overlapHandling="PreventOverlap" yOffset="0" predefinedPositionOrder="TR,TL,BR,BL,R,L,TSR,BSR" xOffset="0" dist="0" allowDegraded="0" centroidInside="0" geometryGeneratorType="PointGeometry" placement="0" repeatDistance="0" geometryGeneratorEnabled="0" preserveRotation="1" rotationAngle="0" offsetUnits="MM" maxCurvedCharAngleIn="25" lineAnchorTextPoint="FollowPlacement" rotationUnit="AngleDegrees" distMapUnitScale="3x:0,0,0,0,0,0" lineAnchorClipping="0" centroidWhole="0" geometryGenerator="" priority="5" lineAnchorType="0" quadOffset="4" fitInPolygonOnly="0" maxCurvedCharAngleOut="-25" offsetType="0" overrunDistanceUnit="MM" repeatDistanceUnits="MM" labelOffsetMapUnitScale="3x:0,0,0,0,0,0" distUnits="MM" lineAnchorPercent="0.5"/>
+          <rendering scaleMax="0" minFeatureSize="0" maxNumLabels="2000" mergeLines="0" scaleVisibility="0" scaleMin="0" drawLabels="1" zIndex="0" labelPerPart="0" obstacleType="1" obstacleFactor="1" fontMaxPixelSize="10000" fontLimitPixelSize="0" fontMinPixelSize="3" upsidedownLabels="0" limitNumLabels="0" obstacle="1" unplacedVisibility="0"/>
           <dd_properties>
             <Option type="Map">
               <Option value="" type="QString" name="name"/>
@@ -758,7 +687,7 @@
               <Option value="false" type="bool" name="drawToAllParts"/>
               <Option value="0" type="QString" name="enabled"/>
               <Option value="point_on_exterior" type="QString" name="labelAnchorPoint"/>
-              <Option value="&lt;symbol alpha=&quot;1&quot; frame_rate=&quot;10&quot; force_rhr=&quot;0&quot; type=&quot;line&quot; is_animated=&quot;0&quot; name=&quot;symbol&quot; clip_to_extent=&quot;1&quot;>&lt;data_defined_properties>&lt;Option type=&quot;Map&quot;>&lt;Option value=&quot;&quot; type=&quot;QString&quot; name=&quot;name&quot;/>&lt;Option name=&quot;properties&quot;/>&lt;Option value=&quot;collection&quot; type=&quot;QString&quot; name=&quot;type&quot;/>&lt;/Option>&lt;/data_defined_properties>&lt;layer locked=&quot;0&quot; id=&quot;{1af8e2ea-580d-453b-a53b-b052b2fc154f}&quot; class=&quot;SimpleLine&quot; enabled=&quot;1&quot; pass=&quot;0&quot;>&lt;Option type=&quot;Map&quot;>&lt;Option value=&quot;0&quot; type=&quot;QString&quot; name=&quot;align_dash_pattern&quot;/>&lt;Option value=&quot;square&quot; type=&quot;QString&quot; name=&quot;capstyle&quot;/>&lt;Option value=&quot;5;2&quot; type=&quot;QString&quot; name=&quot;customdash&quot;/>&lt;Option value=&quot;3x:0,0,0,0,0,0&quot; type=&quot;QString&quot; name=&quot;customdash_map_unit_scale&quot;/>&lt;Option value=&quot;MM&quot; type=&quot;QString&quot; name=&quot;customdash_unit&quot;/>&lt;Option value=&quot;0&quot; type=&quot;QString&quot; name=&quot;dash_pattern_offset&quot;/>&lt;Option value=&quot;3x:0,0,0,0,0,0&quot; type=&quot;QString&quot; name=&quot;dash_pattern_offset_map_unit_scale&quot;/>&lt;Option value=&quot;MM&quot; type=&quot;QString&quot; name=&quot;dash_pattern_offset_unit&quot;/>&lt;Option value=&quot;0&quot; type=&quot;QString&quot; name=&quot;draw_inside_polygon&quot;/>&lt;Option value=&quot;bevel&quot; type=&quot;QString&quot; name=&quot;joinstyle&quot;/>&lt;Option value=&quot;60,60,60,255&quot; type=&quot;QString&quot; name=&quot;line_color&quot;/>&lt;Option value=&quot;solid&quot; type=&quot;QString&quot; name=&quot;line_style&quot;/>&lt;Option value=&quot;0.3&quot; type=&quot;QString&quot; name=&quot;line_width&quot;/>&lt;Option value=&quot;MM&quot; type=&quot;QString&quot; name=&quot;line_width_unit&quot;/>&lt;Option value=&quot;0&quot; type=&quot;QString&quot; name=&quot;offset&quot;/>&lt;Option value=&quot;3x:0,0,0,0,0,0&quot; type=&quot;QString&quot; name=&quot;offset_map_unit_scale&quot;/>&lt;Option value=&quot;MM&quot; type=&quot;QString&quot; name=&quot;offset_unit&quot;/>&lt;Option value=&quot;0&quot; type=&quot;QString&quot; name=&quot;ring_filter&quot;/>&lt;Option value=&quot;0&quot; type=&quot;QString&quot; name=&quot;trim_distance_end&quot;/>&lt;Option value=&quot;3x:0,0,0,0,0,0&quot; type=&quot;QString&quot; name=&quot;trim_distance_end_map_unit_scale&quot;/>&lt;Option value=&quot;MM&quot; type=&quot;QString&quot; name=&quot;trim_distance_end_unit&quot;/>&lt;Option value=&quot;0&quot; type=&quot;QString&quot; name=&quot;trim_distance_start&quot;/>&lt;Option value=&quot;3x:0,0,0,0,0,0&quot; type=&quot;QString&quot; name=&quot;trim_distance_start_map_unit_scale&quot;/>&lt;Option value=&quot;MM&quot; type=&quot;QString&quot; name=&quot;trim_distance_start_unit&quot;/>&lt;Option value=&quot;0&quot; type=&quot;QString&quot; name=&quot;tweak_dash_pattern_on_corners&quot;/>&lt;Option value=&quot;0&quot; type=&quot;QString&quot; name=&quot;use_custom_dash&quot;/>&lt;Option value=&quot;3x:0,0,0,0,0,0&quot; type=&quot;QString&quot; name=&quot;width_map_unit_scale&quot;/>&lt;/Option>&lt;data_defined_properties>&lt;Option type=&quot;Map&quot;>&lt;Option value=&quot;&quot; type=&quot;QString&quot; name=&quot;name&quot;/>&lt;Option name=&quot;properties&quot;/>&lt;Option value=&quot;collection&quot; type=&quot;QString&quot; name=&quot;type&quot;/>&lt;/Option>&lt;/data_defined_properties>&lt;/layer>&lt;/symbol>" type="QString" name="lineSymbol"/>
+              <Option value="&lt;symbol alpha=&quot;1&quot; frame_rate=&quot;10&quot; force_rhr=&quot;0&quot; type=&quot;line&quot; name=&quot;symbol&quot; is_animated=&quot;0&quot; clip_to_extent=&quot;1&quot;>&lt;data_defined_properties>&lt;Option type=&quot;Map&quot;>&lt;Option value=&quot;&quot; type=&quot;QString&quot; name=&quot;name&quot;/>&lt;Option name=&quot;properties&quot;/>&lt;Option value=&quot;collection&quot; type=&quot;QString&quot; name=&quot;type&quot;/>&lt;/Option>&lt;/data_defined_properties>&lt;layer locked=&quot;0&quot; class=&quot;SimpleLine&quot; enabled=&quot;1&quot; pass=&quot;0&quot; id=&quot;{1af8e2ea-580d-453b-a53b-b052b2fc154f}&quot;>&lt;Option type=&quot;Map&quot;>&lt;Option value=&quot;0&quot; type=&quot;QString&quot; name=&quot;align_dash_pattern&quot;/>&lt;Option value=&quot;square&quot; type=&quot;QString&quot; name=&quot;capstyle&quot;/>&lt;Option value=&quot;5;2&quot; type=&quot;QString&quot; name=&quot;customdash&quot;/>&lt;Option value=&quot;3x:0,0,0,0,0,0&quot; type=&quot;QString&quot; name=&quot;customdash_map_unit_scale&quot;/>&lt;Option value=&quot;MM&quot; type=&quot;QString&quot; name=&quot;customdash_unit&quot;/>&lt;Option value=&quot;0&quot; type=&quot;QString&quot; name=&quot;dash_pattern_offset&quot;/>&lt;Option value=&quot;3x:0,0,0,0,0,0&quot; type=&quot;QString&quot; name=&quot;dash_pattern_offset_map_unit_scale&quot;/>&lt;Option value=&quot;MM&quot; type=&quot;QString&quot; name=&quot;dash_pattern_offset_unit&quot;/>&lt;Option value=&quot;0&quot; type=&quot;QString&quot; name=&quot;draw_inside_polygon&quot;/>&lt;Option value=&quot;bevel&quot; type=&quot;QString&quot; name=&quot;joinstyle&quot;/>&lt;Option value=&quot;60,60,60,255&quot; type=&quot;QString&quot; name=&quot;line_color&quot;/>&lt;Option value=&quot;solid&quot; type=&quot;QString&quot; name=&quot;line_style&quot;/>&lt;Option value=&quot;0.3&quot; type=&quot;QString&quot; name=&quot;line_width&quot;/>&lt;Option value=&quot;MM&quot; type=&quot;QString&quot; name=&quot;line_width_unit&quot;/>&lt;Option value=&quot;0&quot; type=&quot;QString&quot; name=&quot;offset&quot;/>&lt;Option value=&quot;3x:0,0,0,0,0,0&quot; type=&quot;QString&quot; name=&quot;offset_map_unit_scale&quot;/>&lt;Option value=&quot;MM&quot; type=&quot;QString&quot; name=&quot;offset_unit&quot;/>&lt;Option value=&quot;0&quot; type=&quot;QString&quot; name=&quot;ring_filter&quot;/>&lt;Option value=&quot;0&quot; type=&quot;QString&quot; name=&quot;trim_distance_end&quot;/>&lt;Option value=&quot;3x:0,0,0,0,0,0&quot; type=&quot;QString&quot; name=&quot;trim_distance_end_map_unit_scale&quot;/>&lt;Option value=&quot;MM&quot; type=&quot;QString&quot; name=&quot;trim_distance_end_unit&quot;/>&lt;Option value=&quot;0&quot; type=&quot;QString&quot; name=&quot;trim_distance_start&quot;/>&lt;Option value=&quot;3x:0,0,0,0,0,0&quot; type=&quot;QString&quot; name=&quot;trim_distance_start_map_unit_scale&quot;/>&lt;Option value=&quot;MM&quot; type=&quot;QString&quot; name=&quot;trim_distance_start_unit&quot;/>&lt;Option value=&quot;0&quot; type=&quot;QString&quot; name=&quot;tweak_dash_pattern_on_corners&quot;/>&lt;Option value=&quot;0&quot; type=&quot;QString&quot; name=&quot;use_custom_dash&quot;/>&lt;Option value=&quot;3x:0,0,0,0,0,0&quot; type=&quot;QString&quot; name=&quot;width_map_unit_scale&quot;/>&lt;/Option>&lt;data_defined_properties>&lt;Option type=&quot;Map&quot;>&lt;Option value=&quot;&quot; type=&quot;QString&quot; name=&quot;name&quot;/>&lt;Option name=&quot;properties&quot;/>&lt;Option value=&quot;collection&quot; type=&quot;QString&quot; name=&quot;type&quot;/>&lt;/Option>&lt;/data_defined_properties>&lt;/layer>&lt;/symbol>" type="QString" name="lineSymbol"/>
               <Option value="0" type="double" name="minLength"/>
               <Option value="3x:0,0,0,0,0,0" type="QString" name="minLengthMapUnitScale"/>
               <Option value="MM" type="QString" name="minLengthUnit"/>
@@ -778,18 +707,19 @@
             <Option value="&quot;shapename&quot;" type="QString"/>
           </Option>
           <Option value="0" type="int" name="embeddedWidgets/count"/>
-          <Option name="variableNames"/>
-          <Option name="variableValues"/>
+          <Option type="invalid" name="variableNames"/>
+          <Option type="invalid" name="variableValues"/>
         </Option>
       </customproperties>
       <blendMode>0</blendMode>
       <featureBlendMode>0</featureBlendMode>
       <layerOpacity>1</layerOpacity>
-      <SingleCategoryDiagramRenderer diagramType="Histogram" attributeLegend="1">
-        <DiagramCategory spacing="5" penAlpha="255" showAxis="1" minScaleDenominator="0" lineSizeScale="3x:0,0,0,0,0,0" sizeScale="3x:0,0,0,0,0,0" backgroundColor="#ffffff" minimumSize="0" rotationOffset="270" width="15" maxScaleDenominator="1e+08" scaleDependency="Area" diagramOrientation="Up" height="15" spacingUnitScale="3x:0,0,0,0,0,0" sizeType="MM" penColor="#000000" opacity="1" direction="0" lineSizeType="MM" penWidth="0" spacingUnit="MM" backgroundAlpha="255" labelPlacementMethod="XHeight" barWidth="5" enabled="0" scaleBasedVisibility="0">
-          <fontProperties italic="0" style="" underline="0" bold="0" description="MS Shell Dlg 2,7.8,-1,5,50,0,0,0,0,0" strikethrough="0"/>
+      <SingleCategoryDiagramRenderer attributeLegend="1" diagramType="Histogram">
+        <DiagramCategory diagramOrientation="Up" maxScaleDenominator="1e+08" height="15" penColor="#000000" enabled="0" spacingUnit="MM" lineSizeScale="3x:0,0,0,0,0,0" direction="0" lineSizeType="MM" backgroundAlpha="255" labelPlacementMethod="XHeight" penAlpha="255" width="15" scaleBasedVisibility="0" sizeScale="3x:0,0,0,0,0,0" rotationOffset="270" minimumSize="0" barWidth="5" showAxis="1" backgroundColor="#ffffff" opacity="1" spacingUnitScale="3x:0,0,0,0,0,0" spacing="5" penWidth="0" sizeType="MM" minScaleDenominator="0" scaleDependency="Area">
+          <fontProperties strikethrough="0" italic="0" bold="0" underline="0" style="" description="MS Shell Dlg 2,7.8,-1,5,50,0,0,0,0,0"/>
+          <attribute label="" field="" color="#000000" colorOpacity="1"/>
           <axisSymbol>
-            <symbol alpha="1" frame_rate="10" force_rhr="0" type="line" is_animated="0" name="" clip_to_extent="1">
+            <symbol alpha="1" frame_rate="10" force_rhr="0" type="line" name="" is_animated="0" clip_to_extent="1">
               <data_defined_properties>
                 <Option type="Map">
                   <Option value="" type="QString" name="name"/>
@@ -797,7 +727,7 @@
                   <Option value="collection" type="QString" name="type"/>
                 </Option>
               </data_defined_properties>
-              <layer locked="0" id="{d0c1d02b-41f7-41b8-ba05-604ff20bc9d6}" class="SimpleLine" enabled="1" pass="0">
+              <layer locked="0" class="SimpleLine" enabled="1" pass="0" id="{d0c1d02b-41f7-41b8-ba05-604ff20bc9d6}">
                 <Option type="Map">
                   <Option value="0" type="QString" name="align_dash_pattern"/>
                   <Option value="square" type="QString" name="capstyle"/>
@@ -839,7 +769,7 @@
           </axisSymbol>
         </DiagramCategory>
       </SingleCategoryDiagramRenderer>
-      <DiagramLayerSettings zIndex="0" priority="0" dist="0" obstacle="0" showAll="1" linePlacementFlags="18" placement="1">
+      <DiagramLayerSettings dist="0" zIndex="0" showAll="1" priority="0" linePlacementFlags="18" placement="1" obstacle="0">
         <properties>
           <Option type="Map">
             <Option value="" type="QString" name="name"/>
@@ -848,7 +778,7 @@
           </Option>
         </properties>
       </DiagramLayerSettings>
-      <geometryOptions removeDuplicateNodes="0" geometryPrecision="0">
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
         <activeChecks/>
         <checkConfiguration type="Map">
           <Option type="Map" name="QgsGeometryGapCheck">
@@ -973,30 +903,30 @@
         <default applyOnUpdate="0" field="objektu_sk" expression=""/>
       </defaults>
       <constraints>
-        <constraint notnull_strength="1" exp_strength="0" field="id" constraints="3" unique_strength="1"/>
-        <constraint notnull_strength="0" exp_strength="0" field="fid" constraints="0" unique_strength="0"/>
-        <constraint notnull_strength="0" exp_strength="0" field="shapename" constraints="0" unique_strength="0"/>
-        <constraint notnull_strength="0" exp_strength="0" field="shapeiso" constraints="0" unique_strength="0"/>
-        <constraint notnull_strength="0" exp_strength="0" field="shapeid" constraints="0" unique_strength="0"/>
-        <constraint notnull_strength="0" exp_strength="0" field="shapegroup" constraints="0" unique_strength="0"/>
-        <constraint notnull_strength="0" exp_strength="0" field="shapetype" constraints="0" unique_strength="0"/>
-        <constraint notnull_strength="0" exp_strength="0" field="objektu_sk" constraints="0" unique_strength="0"/>
+        <constraint exp_strength="0" constraints="3" field="id" unique_strength="1" notnull_strength="1"/>
+        <constraint exp_strength="0" constraints="0" field="fid" unique_strength="0" notnull_strength="0"/>
+        <constraint exp_strength="0" constraints="0" field="shapename" unique_strength="0" notnull_strength="0"/>
+        <constraint exp_strength="0" constraints="0" field="shapeiso" unique_strength="0" notnull_strength="0"/>
+        <constraint exp_strength="0" constraints="0" field="shapeid" unique_strength="0" notnull_strength="0"/>
+        <constraint exp_strength="0" constraints="0" field="shapegroup" unique_strength="0" notnull_strength="0"/>
+        <constraint exp_strength="0" constraints="0" field="shapetype" unique_strength="0" notnull_strength="0"/>
+        <constraint exp_strength="0" constraints="0" field="objektu_sk" unique_strength="0" notnull_strength="0"/>
       </constraints>
       <constraintExpressions>
-        <constraint desc="" exp="" field="id"/>
-        <constraint desc="" exp="" field="fid"/>
-        <constraint desc="" exp="" field="shapename"/>
-        <constraint desc="" exp="" field="shapeiso"/>
-        <constraint desc="" exp="" field="shapeid"/>
-        <constraint desc="" exp="" field="shapegroup"/>
-        <constraint desc="" exp="" field="shapetype"/>
-        <constraint desc="" exp="" field="objektu_sk"/>
+        <constraint field="id" desc="" exp=""/>
+        <constraint field="fid" desc="" exp=""/>
+        <constraint field="shapename" desc="" exp=""/>
+        <constraint field="shapeiso" desc="" exp=""/>
+        <constraint field="shapeid" desc="" exp=""/>
+        <constraint field="shapegroup" desc="" exp=""/>
+        <constraint field="shapetype" desc="" exp=""/>
+        <constraint field="objektu_sk" desc="" exp=""/>
       </constraintExpressions>
       <expressionfields/>
       <attributeactions>
-        <defaultAction key="Canvas" value="{00000000-0000-0000-0000-000000000000}"/>
+        <defaultAction value="{00000000-0000-0000-0000-000000000000}" key="Canvas"/>
       </attributeactions>
-      <attributetableconfig sortExpression="" actionWidgetStyle="dropDown" sortOrder="0">
+      <attributetableconfig sortOrder="0" sortExpression="" actionWidgetStyle="dropDown">
         <columns>
           <column width="-1" hidden="0" type="field" name="id"/>
           <column width="-1" hidden="0" type="field" name="fid"/>
@@ -1038,17 +968,17 @@ def my_form_open(dialog, layer, feature):
       <featformsuppress>0</featformsuppress>
       <editorlayout>tablayout</editorlayout>
       <attributeEditorForm>
-        <labelStyle overrideLabelColor="0" labelColor="0,0,0,255" overrideLabelFont="0">
-          <labelFont italic="0" style="" underline="0" bold="0" description="MS Shell Dlg 2,7.8,-1,5,50,0,0,0,0,0" strikethrough="0"/>
+        <labelStyle overrideLabelFont="0" labelColor="0,0,0,255" overrideLabelColor="0">
+          <labelFont strikethrough="0" italic="0" bold="0" underline="0" style="" description="MS Shell Dlg 2,7.8,-1,5,50,0,0,0,0,0"/>
         </labelStyle>
-        <attributeEditorField index="2" verticalStretch="0" name="shapename" showLabel="1" horizontalStretch="0">
-          <labelStyle overrideLabelColor="0" labelColor="0,0,0,255" overrideLabelFont="0">
-            <labelFont italic="0" style="" underline="0" bold="0" description="MS Shell Dlg 2,7.8,-1,5,50,0,0,0,0,0" strikethrough="0"/>
+        <attributeEditorField index="2" horizontalStretch="0" name="shapename" showLabel="1" verticalStretch="0">
+          <labelStyle overrideLabelFont="0" labelColor="0,0,0,255" overrideLabelColor="0">
+            <labelFont strikethrough="0" italic="0" bold="0" underline="0" style="" description="MS Shell Dlg 2,7.8,-1,5,50,0,0,0,0,0"/>
           </labelStyle>
         </attributeEditorField>
-        <attributeEditorField index="7" verticalStretch="0" name="objektu_sk" showLabel="1" horizontalStretch="0">
-          <labelStyle overrideLabelColor="0" labelColor="0,0,0,255" overrideLabelFont="0">
-            <labelFont italic="0" style="" underline="0" bold="0" description="MS Shell Dlg 2,7.8,-1,5,50,0,0,0,0,0" strikethrough="0"/>
+        <attributeEditorField index="7" horizontalStretch="0" name="objektu_sk" showLabel="1" verticalStretch="0">
+          <labelStyle overrideLabelFont="0" labelColor="0,0,0,255" overrideLabelColor="0">
+            <labelFont strikethrough="0" italic="0" bold="0" underline="0" style="" description="MS Shell Dlg 2,7.8,-1,5,50,0,0,0,0,0"/>
           </labelStyle>
         </attributeEditorField>
       </attributeEditorForm>
@@ -1063,24 +993,24 @@ def my_form_open(dialog, layer, feature):
         <field editable="1" name="shapetype"/>
       </editable>
       <labelOnTop>
-        <field name="fid" labelOnTop="0"/>
-        <field name="id" labelOnTop="0"/>
-        <field name="objektu_sk" labelOnTop="0"/>
-        <field name="shapegroup" labelOnTop="0"/>
-        <field name="shapeid" labelOnTop="0"/>
-        <field name="shapeiso" labelOnTop="0"/>
-        <field name="shapename" labelOnTop="0"/>
-        <field name="shapetype" labelOnTop="0"/>
+        <field labelOnTop="0" name="fid"/>
+        <field labelOnTop="0" name="id"/>
+        <field labelOnTop="0" name="objektu_sk"/>
+        <field labelOnTop="0" name="shapegroup"/>
+        <field labelOnTop="0" name="shapeid"/>
+        <field labelOnTop="0" name="shapeiso"/>
+        <field labelOnTop="0" name="shapename"/>
+        <field labelOnTop="0" name="shapetype"/>
       </labelOnTop>
       <reuseLastValue>
-        <field name="fid" reuseLastValue="0"/>
-        <field name="id" reuseLastValue="0"/>
-        <field name="objektu_sk" reuseLastValue="0"/>
-        <field name="shapegroup" reuseLastValue="0"/>
-        <field name="shapeid" reuseLastValue="0"/>
-        <field name="shapeiso" reuseLastValue="0"/>
-        <field name="shapename" reuseLastValue="0"/>
-        <field name="shapetype" reuseLastValue="0"/>
+        <field reuseLastValue="0" name="fid"/>
+        <field reuseLastValue="0" name="id"/>
+        <field reuseLastValue="0" name="objektu_sk"/>
+        <field reuseLastValue="0" name="shapegroup"/>
+        <field reuseLastValue="0" name="shapeid"/>
+        <field reuseLastValue="0" name="shapeiso"/>
+        <field reuseLastValue="0" name="shapename"/>
+        <field reuseLastValue="0" name="shapetype"/>
       </reuseLastValue>
       <dataDefinedFieldProperties/>
       <widgets/>
@@ -1249,9 +1179,9 @@ def my_form_open(dialog, layer, feature):
   <mapViewDocks3D/>
   <Bookmarks/>
   <Sensors/>
-  <ProjectViewSettings rotation="0" UseProjectScales="0">
+  <ProjectViewSettings UseProjectScales="0" rotation="0">
     <Scales/>
-    <DefaultViewExtent ymin="5814326.46870726067572832" xmin="135970.14642584579996765" xmax="849294.11128787917550653" ymax="6417611.2833740683272481">
+    <DefaultViewExtent xmax="849294.11128787917550653" ymin="5814326.46870726067572832" xmin="135970.14642584579996765" ymax="6417611.2833740683272481">
       <spatialrefsys nativeFormat="Wkt">
         <wkt>PROJCRS["LKS94 / Lithuania TM",BASEGEOGCRS["LKS94",DATUM["Lithuania 1994 (ETRS89)",ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4669]],CONVERSION["Lithuania 1994",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",24,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9998,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",500000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["northing (X)",north,ORDER[1],LENGTHUNIT["metre",1]],AXIS["easting (Y)",east,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Engineering survey, topographic mapping."],AREA["Lithuania - onshore and offshore."],BBOX[53.89,19.02,56.45,26.82]],ID["EPSG",3346]]</wkt>
         <proj4>+proj=tmerc +lat_0=0 +lon_0=24 +k=0.9998 +x_0=500000 +y_0=0 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs</proj4>
@@ -1265,16 +1195,16 @@ def my_form_open(dialog, layer, feature):
       </spatialrefsys>
     </DefaultViewExtent>
   </ProjectViewSettings>
-  <ProjectStyleSettings RandomizeDefaultSymbolColor="1" projectStyleId="attachment:///AIfRzd_styles.db" DefaultSymbolOpacity="1">
+  <ProjectStyleSettings projectStyleId="attachment:///AIfRzd_styles.db" DefaultSymbolOpacity="1" RandomizeDefaultSymbolColor="1">
     <databases/>
   </ProjectStyleSettings>
-  <ProjectTimeSettings frameRate="1" timeStep="1" cumulativeTemporalRange="0" timeStepUnit="h"/>
+  <ProjectTimeSettings cumulativeTemporalRange="0" frameRate="1" timeStepUnit="h" timeStep="1"/>
   <ElevationProperties>
     <terrainProvider type="flat">
-      <TerrainProvider scale="1" offset="0"/>
+      <TerrainProvider offset="0" scale="1"/>
     </terrainProvider>
   </ElevationProperties>
-  <ProjectDisplaySettings CoordinateAxisOrder="Default" CoordinateType="MapCrs">
+  <ProjectDisplaySettings CoordinateType="MapCrs" CoordinateAxisOrder="Default">
     <BearingFormat id="bearing">
       <Option type="Map">
         <Option type="invalid" name="decimal_separator"/>
@@ -1316,7 +1246,7 @@ def my_form_open(dialog, layer, feature):
       </spatialrefsys>
     </CoordinateCustomCrs>
   </ProjectDisplaySettings>
-  <ProjectGpsSettings destinationLayerProvider="postgres" autoAddTrackVertices="0" destinationFollowsActiveLayer="1" destinationLayerName="savivaldybes" autoCommitFeatures="0" destinationLayer="savivaldybes_84e1e2a0_8d8e_4e36_a872_3d30f2afe9b9" destinationLayerSource="service='qgis_server_docker' key='id' srid=3346 type=MultiPolygon checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;savivaldybes&quot; (geom)">
+  <ProjectGpsSettings autoAddTrackVertices="0" destinationLayerProvider="postgres" autoCommitFeatures="0" destinationLayer="savivaldybes_84e1e2a0_8d8e_4e36_a872_3d30f2afe9b9" destinationFollowsActiveLayer="1" destinationLayerSource="service='qgis_server_docker' key='id' srid=3346 type=MultiPolygon checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;savivaldybes&quot; (geom)" destinationLayerName="savivaldybes">
     <timeStampFields/>
   </ProjectGpsSettings>
 </qgis>

@@ -132,12 +132,12 @@ function pridetiTeminiusSluoksnius() {
         "step",
         ["get", "objektu_sk"],
         "#eff3ff",
-        5, "#bdd7e7",
-        10, "#6baed6",
-        25, "#3182bd",
-        100, "#08519c",
+        2, "#bdd7e7",
+        4, "#6baed6",
+        6, "#3182bd",
+        12, "#08519c",
       ],
-      "fill-extrusion-height": ["*", ["get", "objektu_sk"], 400],
+      "fill-extrusion-height": ["*", ["get", "objektu_sk"], 2000],
       "fill-extrusion-opacity": 0.8,
     },
   });
@@ -203,10 +203,7 @@ for (const input of document.querySelectorAll('input[name="basemap"]')) {
 */
 const VERTIMAI = {
   school: "Mokykla",
-  kindergarten: "Darželis",
   hospital: "Ligoninė",
-  doctors: "Gydytojų kabinetas",
-  pharmacy: "Vaistinė",
   fire_station: "Gaisrinė",
   police: "Policija",
   river: "Upė",
