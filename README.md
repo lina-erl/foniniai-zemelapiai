@@ -1,7 +1,5 @@
 # Žemėlapių naršyklės ir elektroninės paslaugos
 
-Lina Erlickienė, VU. Praktiniai darbai: GIS infrastruktūra organizacijai, kuri atlieka patikrinimus Lietuvoje ir rodo statistiką savivaldybių pjūviu.
-
 | Aplankas | Užduotis |
 |---|---|
 | [1 praktinis darbas](1%20praktinis%20darbas/) | 3 foninių žemėlapių stiliai (topografinis, gamtinis, apžvalginis), Maputnik |
