@@ -1,4 +1,4 @@
-# 2 praktinis darbas: QGIS Server, PostgreSQL/PostGIS, WMS ir PMTiles
+# 2 užduotis. Paruošti GIS infrastruktūrą, publikuoti WMS el. paslaugas ir duomenų rinkinius
 
 Lina Erlickienė, VU, „Žemėlapių naršyklės ir elektroninės paslaugos“.
 
