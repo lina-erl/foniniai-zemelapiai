@@ -1,25 +1,27 @@
-# 3 užduotis. Sukurti žemėlapių naršyklę naudojant JS, HTML ir CSS
+# 3 uzduotis. Sukurti zemelapiu narsykle naudojant JS, HTML ir CSS
 
-| Failas | Kas jame |
-|---|---|
-| `index.html` | Puslapio struktūra: skydelis su sluoksniais, statistika, „Info“ langas |
-| `map.js` | Žemėlapis, sluoksniai, objektų identifikavimas, įskiepiai, statistika |
-| `style.css` | Keli papildomi stiliai |
+Zemelapiu narsykle padaryta su HTML, CSS ir JavaScript, zemelapis – MapLibre GL JS, isdestymas – Bootstrap (kaip destytojo pavyzdyje).
+Narsykleje sujungti visi darbai: 1 uzduoties foniniai zemelapiai, 2 uzduoties WMS paslaugos ir PMTiles.
 
-## Kas integruota
+## Failai
+- index.html – puslapis: kaireje sluoksniu sarasas ir statistika, virsuje Info mygtukas
+- map.js – zemelapis, sluoksniai, iskiepiai, paspaudimai ant objektu, statistika
+- style.css – keli papildomi stiliai
 
-- **Foniniai žemėlapiai (1 praktinis darbas):** topografinis, gamtinis, apžvalginis (`../1 praktinis darbas/*.json`). Perjungus foną, teminiai sluoksniai ir matavimai lieka (`setStyle` + `transformStyle`).
-- **Teminės WMS paslaugos (2 praktinis darbas, QGIS Server):** `objektai`, `savivaldybes`, `upes`, su legenda (`GetLegendGraphic`).
-- **PMTiles (2 praktinis darbas):** `../2 praktinis darbas/savivaldybes.pmtiles`: 3D savivaldybės, aukštis ir spalva pagal patikrintų objektų skaičių.
-- **Žemėlapio valdymas:** priartinimas / nutolinimas, kompasas, visas ekranas, mastelio juosta.
-- **Objektų informacija:** paspaudus rodomi WMS (`GetFeatureInfo`, laukų alias iš QGIS formų) ir PMTiles atributai.
-- **1 įskiepis – vietovardžių paieška:** [MapLibre Geocoder](https://github.com/maplibre/maplibre-gl-geocoder) su išoriniu [OpenStreetMap Nominatim API](https://nominatim.org/).
-- **2 įskiepis – matavimai:** atstumai ir plotai, [maplibre-gl-terradraw](https://github.com/watergis/maplibre-gl-terradraw).
-- **Teminis funkcionalumas:** skiltyje „Statistika matomoje teritorijoje“ iš PMTiles apskaičiuojama, kiek savivaldybių ir patikrintų objektų matoma žemėlapyje, vidurkis ir 5 savivaldybės su daugiausia objektų.
+## Kas yra narsykleje
+- foniniai zemelapiai is 1 uzduoties: topografinis, gamtinis, apzvalginis. Pakeitus fona, teminiai sluoksniai lieka
+- 3 WMS paslaugos is QGIS Server: objektai, savivaldybes, upes. Prie kiekvienos rodoma legenda
+- PMTiles: savivaldybes 3D, kuo daugiau objektu, tuo auksciau ir tamsiau
+- zemelapio valdymas: priartinimas, nutolinimas, kompasas, visas ekranas, mastelio juosta
+- paspaudus ant zemelapio rodoma objekto informacija (is WMS ir PMTiles)
+- 1 iskiepis: vietoviu paieska (MapLibre Geocoder), naudoja isorini OpenStreetMap Nominatim API
+- 2 iskiepis: atstumu ir plotu matavimas (maplibre-gl-terradraw)
+- statistika: kiek savivaldybiu ir objektu matosi ekrane, vidurkis ir 5 savivaldybes su daugiausia objektu. Pasikeicia kaskart pajudinus zemelapi
+- Info langas: kam skirta narsykle, kokie duomenys ir is kur jie paimti
 
-## Kaip paleisti
+## Paleidimas
+1. Paleisti QGIS Server is 2 uzduoties (docker compose start), kitaip WMS sluoksniai nesimatys
+2. VS Code atsidaryti visa repozitorijos aplanka, nes naudojami failai is 1 ir 2 uzduoties aplanku
+3. Ant 3 praktinis darbas/index.html spausti desini peles mygtuka → Open with Live Server
 
-1. Paleisti QGIS Server (2 praktinis darbas): aplanke `qgis-server-docker` – `docker compose start`.
-2. VS Code atidaryti visą repozitorijos aplanką (**File → Open Folder…**), nes naršyklė naudoja failus iš `1 praktinis darbas` ir `2 praktinis darbas`.
-3. Atidaryti `3 praktinis darbas/index.html` → dešinysis pelės mygtukas → **Open with Live Server**.
-   PMTiles failas skaitomas dalimis per HTTP, todėl tiesiai iš disko (`file://`) jis neveiks.
+Tiesiai is disko (dukart spragtelejus index.html) neveiks, nes PMTiles failas skaitomas per HTTP.
