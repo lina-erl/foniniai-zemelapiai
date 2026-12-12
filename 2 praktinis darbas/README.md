@@ -1,13 +1,9 @@
 # 2 uzduotis. Paruosti GIS infrastruktura, publikuoti WMS el. paslaugas ir duomenu rinkinius
 
-QGIS Server paleistas per Docker, duomenys laikomi PostgreSQL/PostGIS bazeje (studijos_zemelapiu_narsykles).
-Is bazes padarytos 3 WMS paslaugos ir vienas PMTiles failas.
-
 ## Duomenys bazeje
 - savivaldybes – plotai, 60 savivaldybiu (geoBoundaries)
 - objektai – taskai, mokyklos, ligonines, gaisrines, policija (OpenStreetMap, Geofabrik)
 - upes – linijos, upes ir kanalai (OpenStreetMap, Geofabrik)
-
 Visi duomenys LKS94 (EPSG:3346).
 
 ## QGIS projektai (WMS paslaugos)
@@ -38,4 +34,4 @@ docker compose up -d
 Paslaugos tikrinimas narsykleje: http://localhost/qgisserver/objektai?SERVICE=WMS&REQUEST=GetCapabilities
 (vietoj objektai galima rasyti savivaldybes arba upes)
 
-Duomenys: © OpenStreetMap contributors (ODbL), geoBoundaries.
+Duomenys: OpenStreetMap, geoBoundaries.
