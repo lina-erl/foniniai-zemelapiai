@@ -1,4 +1,4 @@
-# 3 praktinis darbas: žemėlapių naršyklė
+# 3 užduotis. Sukurti žemėlapių naršyklę naudojant JS, HTML ir CSS
 
 Lina Erlickienė, VU, 2026. HTML, CSS, JS + [MapLibre GL JS](https://maplibre.org/) 6 ir Bootstrap.
 
