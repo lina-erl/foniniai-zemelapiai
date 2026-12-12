@@ -1,10 +1,7 @@
 # 3 uzduotis. Sukurti zemelapiu narsykle naudojant JS, HTML ir CSS
 
-Zemelapiu narsykle padaryta su HTML, CSS ir JavaScript, zemelapis – MapLibre GL JS, isdestymas – Bootstrap (kaip destytojo pavyzdyje).
-Narsykleje sujungti visi darbai: 1 uzduoties foniniai zemelapiai, 2 uzduoties WMS paslaugos ir PMTiles.
-
 ## Failai
-- index.html – puslapis: kaireje sluoksniu sarasas ir statistika, virsuje Info mygtukas
+- index.html 
 - map.js – zemelapis, sluoksniai, iskiepiai, paspaudimai ant objektu, statistika
 - style.css – keli papildomi stiliai
 
@@ -19,9 +16,5 @@ Narsykleje sujungti visi darbai: 1 uzduoties foniniai zemelapiai, 2 uzduoties WM
 - statistika: kiek savivaldybiu ir objektu matosi ekrane, vidurkis ir 5 savivaldybes su daugiausia objektu. Pasikeicia kaskart pajudinus zemelapi
 - Info langas: kam skirta narsykle, kokie duomenys ir is kur jie paimti
 
-## Paleidimas
-1. Paleisti QGIS Server is 2 uzduoties (docker compose start), kitaip WMS sluoksniai nesimatys
-2. VS Code atsidaryti visa repozitorijos aplanka, nes naudojami failai is 1 ir 2 uzduoties aplanku
-3. Ant 3 praktinis darbas/index.html spausti desini peles mygtuka → Open with Live Server
 
-Tiesiai is disko (dukart spragtelejus index.html) neveiks, nes PMTiles failas skaitomas per HTTP.
+
