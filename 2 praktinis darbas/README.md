@@ -1,49 +1,41 @@
-# 2 užduotis. Paruošti GIS infrastruktūrą, publikuoti WMS el. paslaugas ir duomenų rinkinius
+# 2 uzduotis. Paruosti GIS infrastruktura, publikuoti WMS el. paslaugas ir duomenu rinkinius
 
-## Kas yra
+QGIS Server paleistas per Docker, duomenys laikomi PostgreSQL/PostGIS bazeje (studijos_zemelapiu_narsykles).
+Is bazes padarytos 3 WMS paslaugos ir vienas PMTiles failas.
 
-| Failas | Kas tai |
-|---|---|
-| `savivaldybes.qgs` | WMS „Patikrinimų statistika savivaldybėse“: plotai, **kiekybinė** skalė (Graduated, Natural Breaks, 5 klasės) + užrašai |
-| `objektai.qgs` | WMS „Objektai“: taškai, rodomi 4 tipai (filtras), **kokybinė** skalė (Categorized pagal objekto tipą) + užrašai, matomi nuo 1:100 000 |
-| `upes.qgs` | WMS „Lietuvos upės ir kanalai“: linijos, Categorized (upė / kanalas) + užrašai palei liniją |
-| `savivaldybes.pmtiles` | Savivaldybių vektorinės kaladėlės (PMTiles, EPSG:3857, zoom 4–12; laukai `pavadinimas`, `iso`, `objektu_sk`) |
-| `docker-compose.yml` | QGIS Server (`camptocamp/qgis-server`) + nginx konteineriai |
-| `nginx.conf` | `/qgisserver/<projektas>` paverčia į `map=/etc/qgis/projects/<projektas>.qgs` |
-| `pg_service.conf` | Serverio prisijungimas prie DB per servisą `qgis_server_docker` (vartotojas `qgisserver_app`, tik SELECT) |
+## Duomenys bazeje
+- savivaldybes – plotai, 60 savivaldybiu (geoBoundaries)
+- objektai – taskai, mokyklos, ligonines, gaisrines, policija (OpenStreetMap, Geofabrik)
+- upes – linijos, upes ir kanalai (OpenStreetMap, Geofabrik)
 
-## Duomenų bazė
+Visi duomenys LKS94 (EPSG:3346).
 
-PostgreSQL + PostGIS, DB `studijos_zemelapiu_narsykles`, EPSG:3346:
-- `savivaldybes` (MultiPolygon, 60) – geoBoundaries ADM2, `objektu_sk` = rodomų objektų (4 tipų) skaičius savivaldybėje;
-- `objektai` (Point, 1055) – OSM (Geofabrik) objektai; WMS paslauga filtru rodo 4 tipus (178): mokyklos, ligoninės, gaisrinės, policija;
-- `upes` (MultiLineString, 3241) – OSM (Geofabrik) upės ir kanalai.
+## QGIS projektai (WMS paslaugos)
+- savivaldybes.qgs – savivaldybes nuspalvintos pagal objektu skaiciu (kiekybine skale, Natural Breaks, 5 klases), uzrasyti savivaldybiu pavadinimai
+- objektai.qgs – kiekvienas objekto tipas savo spalva (kokybine skale), pavadinimai matosi tik priartinus. Bazeje yra 1055 objektai, bet rodomi tik 4 tipai (178 objektai), tam sluoksniui uzdetas filtras
+- upes.qgs – upes tamsiai melynos, kanalai sviesiai melyni punktyru, pavadinimai eina palei upe
 
-Projektuose prisijungimas nurodytas tik kaip `service='qgis_server_docker'`, todėl juose nėra slaptažodžių.
+Visuose projektuose:
+- formoje palikti tik reikalingi laukai su lietuviskais pavadinimais (alias), jie rodomi paspaudus ant objekto (GetFeatureInfo)
+- uzpildyti paslaugos ir sluoksnio metaduomenys
+- leidziamos koordinaciu sistemos EPSG:3346, EPSG:3857, EPSG:4326
+- patikrinta per Test Configuration, projektas validus
+- prie bazes jungiamasi per servisa qgis_server_docker, todel projektuose nera slaptazodziu
 
-Visuose projektuose: forma riboja rodomus laukus ir nurodo jų alias reikšmes (naudojama GetFeatureInfo atsakyme),
-aprašyti paslaugos ir sluoksnio metaduomenys, CRS: EPSG:3346, EPSG:3857, EPSG:4326, projektas patikrintas (`Project is valid`).
+## Serveris
+- docker-compose.yml – du konteineriai: QGIS Server ir nginx
+- nginx.conf – adresa /qgisserver/objektai pavercia i projekta objektai.qgs
+- pg_service.conf – serverio prisijungimas prie bazes. Naudojamas atskiras vartotojas qgisserver_app, kuris gali tik skaityti duomenis
 
-## Kaip paleisti
+## PMTiles
+- savivaldybes.pmtiles – tos pacios savivaldybes kaip vektorines kaladeles viename faile (zoom 4–12), naudojamas 3 uzduotyje
 
-Failų išdėstymas paleidimui:
-```
-qgis-server-docker/
-├── docker-compose.yml
-├── conf/nginx.conf
-├── conf/pg_service.conf
-└── projects/savivaldybes.qgs, objektai.qgs, upes.qgs
-```
+## Paleidimas
+Failai sudedami taip: docker-compose.yml, conf/nginx.conf, conf/pg_service.conf, projects/*.qgs. Tada:
 ```
 docker compose up -d
 ```
-Pavyzdinės užklausos:
-```
-http://localhost/qgisserver/objektai?SERVICE=WMS&REQUEST=GetCapabilities
-http://localhost/qgisserver/objektai?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=objektai&STYLES=&CRS=EPSG:3857&BBOX=2322534,7143919,2996648,7649245&WIDTH=800&HEIGHT=600&FORMAT=image/png&TRANSPARENT=true
-```
-Sluoksnių vardai (`LAYERS=`): `savivaldybes`, `objektai`, `upes`.
-
-PMTiles failą galima peržiūrėti https://pmtiles.io (nutempti failą).
+Paslaugos tikrinimas narsykleje: http://localhost/qgisserver/objektai?SERVICE=WMS&REQUEST=GetCapabilities
+(vietoj objektai galima rasyti savivaldybes arba upes)
 
 Duomenys: © OpenStreetMap contributors (ODbL), geoBoundaries.
