@@ -28,10 +28,9 @@ Visuose projektuose:
 
 ## Paleidimas
 Failai sudedami taip: docker-compose.yml, conf/nginx.conf, conf/pg_service.conf, projects/*.qgs. Tada:
-```
+
 docker compose up -d
-```
+
 Paslaugos tikrinimas narsykleje: http://localhost/qgisserver/objektai?SERVICE=WMS&REQUEST=GetCapabilities
-(vietoj objektai galima rasyti savivaldybes arba upes)
 
 Duomenys: OpenStreetMap, geoBoundaries.
