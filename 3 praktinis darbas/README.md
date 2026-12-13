@@ -11,7 +11,7 @@
 - PMTiles: savivaldybes 3D, kuo daugiau objektu, tuo auksciau ir tamsiau
 - zemelapio valdymas: priartinimas, nutolinimas, kompasas, visas ekranas, mastelio juosta
 - paspaudus ant zemelapio rodoma objekto informacija (is WMS ir PMTiles)
-- 1 iskiepis: vietoviu paieska (MapLibre Geocoder), naudoja isorini OpenStreetMap Nominatim API
-- 2 iskiepis: atstumu ir plotu matavimas (maplibre-gl-terradraw)
+- vietoviu paieska (MapLibre Geocoder), naudoja isorini OpenStreetMap Nominatim API
+- atstumu ir plotu matavimas (maplibre-gl-terradraw)
 - statistika: kiek savivaldybiu ir objektu matosi ekrane, vidurkis ir 5 savivaldybes su daugiausia objektu. Pasikeicia kaskart pajudinus zemelapi
 - Info langas: kam skirta narsykle, kokie duomenys ir is kur jie paimti
