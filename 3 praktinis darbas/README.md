@@ -15,3 +15,4 @@
 - atstumu ir plotu matavimas (maplibre-gl-terradraw)
 - statistika: kiek savivaldybiu ir objektu matosi ekrane, vidurkis ir 5 savivaldybes su daugiausia objektu. Pasikeicia kaskart pajudinus zemelapi
 - Info langas: kam skirta narsykle, kokie duomenys ir is kur jie paimti
+
